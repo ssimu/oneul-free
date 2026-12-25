@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T23:21+09:00",
+ "checked": "2026-12-25T23:42+09:00",
  "rule": "v002",
  "items": [
   {
@@ -108,21 +108,6 @@
    "pick": false
   },
   {
-   "id": "com.whitewind.spacepixelflow",
-   "title": "[365fun] Space Pixel Flow",
-   "os": "안드로이드",
-   "kind": "게임",
-   "store": null,
-   "rank": 1,
-   "was": "1,500원",
-   "end": "2026-12-26T08:59:00+09:00",
-   "rating": null,
-   "ratings": 0,
-   "iap": false,
-   "url": "https://play.google.com/store/apps/details?id=com.whitewind.spacepixelflow",
-   "pick": false
-  },
-  {
    "id": "com.whitewind.sandblockpuzzle",
    "title": "[365fun] Sand Block Puzzle",
    "os": "안드로이드",
@@ -135,6 +120,21 @@
    "ratings": 0,
    "iap": false,
    "url": "https://play.google.com/store/apps/details?id=com.whitewind.sandblockpuzzle",
+   "pick": false
+  },
+  {
+   "id": "com.whitewind.spacepixelflow",
+   "title": "[365fun] Space Pixel Flow",
+   "os": "안드로이드",
+   "kind": "게임",
+   "store": null,
+   "rank": 1,
+   "was": "1,500원",
+   "end": "2026-12-26T08:59:00+09:00",
+   "rating": null,
+   "ratings": 0,
+   "iap": false,
+   "url": "https://play.google.com/store/apps/details?id=com.whitewind.spacepixelflow",
    "pick": false
   },
   {
@@ -393,6 +393,21 @@
    "pick": false
   },
   {
+   "id": "com.watchfacestudio.winter.galaxydesign",
+   "title": "Winter Animated Watch Face",
+   "os": "안드로이드",
+   "kind": "꾸미기",
+   "store": null,
+   "rank": 1,
+   "was": "3,000원",
+   "end": "2027-01-02T08:59:00+09:00",
+   "rating": null,
+   "ratings": 0,
+   "iap": false,
+   "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.winter.galaxydesign",
+   "pick": false
+  },
+  {
    "id": "com.whitewind.bullethell",
    "title": "[365fun] Bullet Hell",
    "os": "안드로이드",
@@ -435,21 +450,6 @@
    "ratings": 0,
    "iap": false,
    "url": "https://play.google.com/store/apps/details?id=com.whitewind.matchinggame2",
-   "pick": false
-  },
-  {
-   "id": "com.watchfacestudio.winter.galaxydesign",
-   "title": "Winter Animated Watch Face",
-   "os": "안드로이드",
-   "kind": "꾸미기",
-   "store": null,
-   "rank": 1,
-   "was": "3,000원",
-   "end": "2027-01-02T08:59:00+09:00",
-   "rating": null,
-   "ratings": 0,
-   "iap": false,
-   "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.winter.galaxydesign",
    "pick": false
   },
   {
@@ -852,7 +852,7 @@
    "was": "1,399원",
    "end": "2026-12-27T08:59:00+09:00",
    "rating": 4.7,
-   "ratings": 74390,
+   "ratings": 74393,
    "iap": true,
    "url": "https://play.google.com/store/apps/details?id=com.eapublishing.dhsw.paid",
    "pick": true
@@ -912,7 +912,7 @@
    "was": "1,600원",
    "end": "2026-12-28T08:59:00+09:00",
    "rating": 4.7,
-   "ratings": 4978,
+   "ratings": 4982,
    "iap": true,
    "url": "https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium",
    "pick": true
@@ -1047,9 +1047,24 @@
    "was": "999원",
    "end": "2026-12-30T08:59:00+09:00",
    "rating": 4.6,
-   "ratings": 240435,
+   "ratings": 240436,
    "iap": true,
    "url": "https://play.google.com/store/apps/details?id=com.pockettrend.neomonsters",
+   "pick": true
+  },
+  {
+   "id": "com.Gcenter.KingofDefense2.towerdefense.TD.premium",
+   "title": "King of Defense 2: TD Premium",
+   "os": "안드로이드",
+   "kind": "게임",
+   "store": null,
+   "rank": 2,
+   "was": "4,600원",
+   "end": "2026-12-30T08:59:00+09:00",
+   "rating": 4.5,
+   "ratings": 2151,
+   "iap": true,
+   "url": "https://play.google.com/store/apps/details?id=com.Gcenter.KingofDefense2.towerdefense.TD.premium",
    "pick": true
   },
   {
@@ -1065,21 +1080,6 @@
    "ratings": 1875,
    "iap": true,
    "url": "https://play.google.com/store/apps/details?id=com.Gcenter.SciFi.Survivor.io.Firenow.premium",
-   "pick": true
-  },
-  {
-   "id": "com.Gcenter.KingofDefense2.towerdefense.TD.premium",
-   "title": "King of Defense 2: TD Premium",
-   "os": "안드로이드",
-   "kind": "게임",
-   "store": null,
-   "rank": 2,
-   "was": "4,600원",
-   "end": "2026-12-30T08:59:00+09:00",
-   "rating": 4.5,
-   "ratings": 2150,
-   "iap": true,
-   "url": "https://play.google.com/store/apps/details?id=com.Gcenter.KingofDefense2.towerdefense.TD.premium",
    "pick": true
   },
   {
@@ -1143,6 +1143,21 @@
    "pick": false
   },
   {
+   "id": "com.gmg.icon.pack.squid.theme",
+   "title": "Squid - Icon Pack",
+   "os": "안드로이드",
+   "kind": "꾸미기",
+   "store": null,
+   "rank": 2,
+   "was": "1,500원",
+   "end": "2027-01-02T08:59:00+09:00",
+   "rating": null,
+   "ratings": 0,
+   "iap": true,
+   "url": "https://play.google.com/store/apps/details?id=com.gmg.icon.pack.squid.theme",
+   "pick": false
+  },
+  {
    "id": "com.gmg.icon.pack.meteoroid.theme",
    "title": "Meteoroid - Icon Pack",
    "os": "안드로이드",
@@ -1170,21 +1185,6 @@
    "ratings": 0,
    "iap": true,
    "url": "https://play.google.com/store/apps/details?id=com.gmg.you.r.circle.icon.pack.theme",
-   "pick": false
-  },
-  {
-   "id": "com.gmg.icon.pack.squid.theme",
-   "title": "Squid - Icon Pack",
-   "os": "안드로이드",
-   "kind": "꾸미기",
-   "store": null,
-   "rank": 2,
-   "was": "1,500원",
-   "end": "2027-01-02T08:59:00+09:00",
-   "rating": null,
-   "ratings": 0,
-   "iap": true,
-   "url": "https://play.google.com/store/apps/details?id=com.gmg.icon.pack.squid.theme",
    "pick": false
   },
   {
@@ -1338,21 +1338,6 @@
    "pick": false
   },
   {
-   "id": "com.pas.keybaord.runner.game",
-   "title": "Prison Runner: Obby Runner 3D",
-   "os": "안드로이드",
-   "kind": "게임",
-   "store": null,
-   "rank": 2,
-   "was": "4,400원",
-   "end": "2027-01-07T08:59:00+09:00",
-   "rating": null,
-   "ratings": 0,
-   "iap": true,
-   "url": "https://play.google.com/store/apps/details?id=com.pas.keybaord.runner.game",
-   "pick": false
-  },
-  {
    "id": "com.pas.obby.runner.game",
    "title": "Great Grand Game V6",
    "os": "안드로이드",
@@ -1365,6 +1350,21 @@
    "ratings": 0,
    "iap": true,
    "url": "https://play.google.com/store/apps/details?id=com.pas.obby.runner.game",
+   "pick": false
+  },
+  {
+   "id": "com.pas.keybaord.runner.game",
+   "title": "Prison Runner: Obby Runner 3D",
+   "os": "안드로이드",
+   "kind": "게임",
+   "store": null,
+   "rank": 2,
+   "was": "4,400원",
+   "end": "2027-01-07T08:59:00+09:00",
+   "rating": null,
+   "ratings": 0,
+   "iap": true,
+   "url": "https://play.google.com/store/apps/details?id=com.pas.keybaord.runner.game",
    "pick": false
   },
   {
