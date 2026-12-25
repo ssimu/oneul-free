@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://ssimu.github.io/oneul-free/sitemap.xml
